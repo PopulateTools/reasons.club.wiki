@@ -12,7 +12,7 @@ List of features to be implemented. The first few items in the list are prioriti
 * Bug: Issue Header: votes counter [#6](https://github.com/furilo/reasons.club/issues/6)
 * Explore Clubs: tag them, list tags [#7](https://github.com/furilo/reasons.club/issues/7)
 * Reason Flagging: #dataNeeded, #opinion, #duplicated, #deleted [#8](https://github.com/furilo/reasons.club/issues/8)
-* Before creating Reason: warn guidelines (not duplicated, not opinion, fact based...)
+* Before creating Reason: warn guidelines (not duplicated, not opinion, fact based...) [#9](https://github.com/furilo/reasons.club/issues/9)
 * Issue: Change title ajax / Edit Club Type
 * Reason: edit Reason title
 * Karma: 

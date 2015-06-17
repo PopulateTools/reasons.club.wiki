@@ -6,7 +6,7 @@ We'll try to keep a brief changelog to be able to follow improvements in the pro
 
 ## Backlog
 
-List of features to be implemented. The first few items in the list are prioritized, the rest are things we would like to work on in the future. [Issues](https://github.com/furilo/reasons.club/issues) are to be created for each new feature, and PR sent. So issues win over this list, which will get outdated at any time. If you want to propose or request a feature, see 
+List of features to be implemented. The first few items in the list are prioritized, the rest are things we would like to work on in the future. [Issues](https://github.com/furilo/reasons.club/issues) are to be created for each new feature, and PR sent. So issues win over this list, which will get outdated at any time. If you want to propose or request a feature, see [Feature Requests](https://github.com/furilo/reasons.club#feature-requests)
 
 * Notifications/Mail suscriptions [#4](https://github.com/furilo/reasons.club/issues/4)
 * Bug: Issue Header: votes counter [#6](https://github.com/furilo/reasons.club/issues/6)

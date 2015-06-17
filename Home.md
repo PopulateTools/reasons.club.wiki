@@ -21,18 +21,17 @@ List of features to be implemented. The first few items in the list are prioriti
 * [#16](https://github.com/furilo/reasons.club/issues/16) Issue log 
 * [#17](https://github.com/furilo/reasons.club/issues/17) Counters: Issues https://github.com/charlotte-ruby/impressionist
 * [#18](https://github.com/furilo/reasons.club/issues/18) Private club: make it not accessible by the rest 
-* Autofollow Twitter friends
-* View friends activity
-* Campaign duration tools
-* After voting period: let user select a winner
-* Create Club: invite while creating
-* Modal - Share buttons
-* i18n
-* Reason: references
-* Reason: comments
-* See which users have voted each reason / Public profile
-* Mail alert: when activity in something you created (issue, reason)
-* Edit Reason Description: warn about MD usage
-* Give different weights for each reason
-* A chat for an issue? (assembly...)
-* Mail alert: when someone joins* 
+* [#19](https://github.com/furilo/reasons.club/issues/19) Autofollow Twitter friends
+* [#20](https://github.com/furilo/reasons.club/issues/20) View friends activity
+* [#21](https://github.com/furilo/reasons.club/issues/21) Campaign duration tools
+* [#22](https://github.com/furilo/reasons.club/issues/22) After voting period: let user select a winner
+* [#23](https://github.com/furilo/reasons.club/issues/23) Create Club: invite while creating
+* [#24](https://github.com/furilo/reasons.club/issues/24) Modal - Share buttons
+* [#25](https://github.com/furilo/reasons.club/issues/25) i18n
+* [#26](https://github.com/furilo/reasons.club/issues/26) Reason: references
+* [#27](https://github.com/furilo/reasons.club/issues/27) Reason: comments
+* [#28](https://github.com/furilo/reasons.club/issues/28) See which users have voted each reason / Public profile
+* [#29](https://github.com/furilo/reasons.club/issues/29) Edit Reason Description: warn about MD usage
+* [#30](https://github.com/furilo/reasons.club/issues/30) Give different weights for each reason
+* [#31](https://github.com/furilo/reasons.club/issues/31) A chat for an issue? (assembly...)
+* [#32](https://github.com/furilo/reasons.club/issues/32) Mail alert: when someone joins* 

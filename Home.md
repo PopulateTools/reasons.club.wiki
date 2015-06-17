@@ -1,4 +1,4 @@
-Read more about reasons.club in the [readme]().
+Read more about reasons.club in the [readme](https://github.com/furilo/reasons.club/blob/master/README.md).
 
 ## Changelog
 
@@ -16,8 +16,8 @@ List of features to be implemented. The first few items in the list are prioriti
 * Issue: Change title ajax / Edit Club Type
 * Reason: edit Reason title
 * Karma: 
-* Arreglar modal/reason (eliminar modal y que tenga su propia página?)
-* Añadir GAnalytics Events: modal login/logins; 
+* Fix reason's modal (either give a specific url to reason that will use the modal, or its own page)
+* Add GAnalytics Events: modal login/logins; 
 * Issue log
 * Counters: Issues https://github.com/charlotte-ruby/impressionist
 * Autofollow Twitter friends
@@ -33,6 +33,6 @@ List of features to be implemented. The first few items in the list are prioriti
 * Mail alert: when activity in something you created (issue, reason)
 * Private club: make it not accessible by the rest
 * Edit Reason Description: warn about MD usage
-* Asignar a pesos relativos a cada razón
+* Give different weights for each reason
 * A chat for an issue? (assembly...)
 * Mail alert: when someone joins* 

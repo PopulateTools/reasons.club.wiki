@@ -13,9 +13,9 @@ List of features to be implemented. The first few items in the list are prioriti
 * Explore Clubs: tag them, list tags [#7](https://github.com/furilo/reasons.club/issues/7)
 * Reason Flagging: #dataNeeded, #opinion, #duplicated, #deleted [#8](https://github.com/furilo/reasons.club/issues/8)
 * Before creating Reason: warn guidelines (not duplicated, not opinion, fact based...) [#9](https://github.com/furilo/reasons.club/issues/9)
-* Issue: Change title ajax / Edit Club Type
-* Reason: edit Reason title
-* Karma: 
+* Issue: Change title ajax / Edit Club Type [#11](https://github.com/furilo/reasons.club/issues/11)
+* Reason: edit Reason title [#12](https://github.com/furilo/reasons.club/issues/12)
+* Karma [#13](https://github.com/furilo/reasons.club/issues/13)
 * Fix reason's modal (either give a specific url to reason that will use the modal, or its own page)
 * Add GAnalytics Events: modal login/logins; 
 * Issue log

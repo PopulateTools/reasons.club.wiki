@@ -16,9 +16,9 @@ List of features to be implemented. The first few items in the list are prioriti
 * Issue: Change title ajax / Edit Club Type [#11](https://github.com/furilo/reasons.club/issues/11)
 * Reason: edit Reason title [#12](https://github.com/furilo/reasons.club/issues/12)
 * Karma [#13](https://github.com/furilo/reasons.club/issues/13)
-* Fix reason's modal (either give a specific url to reason that will use the modal, or its own page)
-* Add GAnalytics Events: modal login/logins; 
-* Issue log
+* Fix reason's modal [#14](https://github.com/furilo/reasons.club/issues/14)
+* Add GAnalytics Events: modal login/logins [#15](https://github.com/furilo/reasons.club/issues/15) 
+* Issue log [#16](https://github.com/furilo/reasons.club/issues/16)
 * Counters: Issues https://github.com/charlotte-ruby/impressionist
 * Autofollow Twitter friends
 * View friends activity

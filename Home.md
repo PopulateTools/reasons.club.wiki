@@ -9,7 +9,7 @@ We'll try to keep a brief changelog to be able to follow improvements in the pro
 List of features to be implemented. The first few items in the list are prioritized, the rest are things we would like to work on in the future. [Issues](https://github.com/furilo/reasons.club/issues) are to be created for each new feature, and PR sent. So issues win over this list, which will get outdated at any time. If you want to propose or request a feature, see 
 
 * Notifications/Mail suscriptions
-* Bug: Issue Header: votes counter
+* Bug: Issue Header: votes counter #6
 * Explore Clubs: tag them, list tags
 * Reason Flagging: #dataNeeded, #opinion, #duplicated, #deleted
 * Before creating Reason: warn guidelines (not duplicated, not opinion, fact based...)

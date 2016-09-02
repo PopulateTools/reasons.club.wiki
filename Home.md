@@ -9,7 +9,7 @@ We'll try to keep a brief changelog to be able to follow improvements in the pro
 We have planned a short sprint to solve some basic issues so we can do a soft-relaunch. These would be the issues to tackle: 
 
 * [#4](https://github.com/furilo/reasons.club/issues/4) Notifications/Mail suscriptions 
-* [#14](https://github.com/furilo/reasons.club/issues/14) Fix reason's modal 
+* --[#14](https://github.com/furilo/reasons.club/issues/14) Fix reason's modal--
 * [#18](https://github.com/furilo/reasons.club/issues/18) Private club: make it not accessible by the rest 
 * [#11](https://github.com/furilo/reasons.club/issues/11) Issue: Change title ajax / Edit Club Type 
 * [#12](https://github.com/furilo/reasons.club/issues/12) Reason: edit Reason title 

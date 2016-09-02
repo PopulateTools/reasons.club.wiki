@@ -10,7 +10,7 @@ We have planned a short sprint to solve some basic issues so we can do a soft-re
 
 * [#4](https://github.com/furilo/reasons.club/issues/4) Notifications/Mail suscriptions 
 * <del>[#14](https://github.com/furilo/reasons.club/issues/14) Fix reason's modal</del>
-* [#18](https://github.com/furilo/reasons.club/issues/18) Private club: make it not accessible by the rest 
+* <del>[#18](https://github.com/furilo/reasons.club/issues/18) Private club: make it not accessible by the rest</del>
 * [#11](https://github.com/furilo/reasons.club/issues/11) Issue: Change title ajax / Edit Club Type 
 * [#12](https://github.com/furilo/reasons.club/issues/12) Reason: edit Reason title 
 * [#44](https://github.com/furilo/reasons.club/issues/44) Substitute SMTP

@@ -17,7 +17,7 @@ We have planned a short sprint to solve some basic issues so we can do a soft-re
 
 If we have time in the sprint, we can follow with: 
 
-* [#6](https://github.com/furilo/reasons.club/issues/6) Bug: Issue Header: votes counter 
+* <del>[#6](https://github.com/furilo/reasons.club/issues/6) Bug: Issue Header: votes counter</del>
 * [#7](https://github.com/furilo/reasons.club/issues/7) Explore Clubs: tag them, list tags
 
 
